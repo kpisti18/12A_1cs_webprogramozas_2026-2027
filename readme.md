@@ -7,3 +7,5 @@
 - [Játékosnév](https://kpisti18.github.io/12A_1cs_webprogramozas_2026-2027/005_jatekosnev)
 - [Zeneválasztó](https://kpisti18.github.io/12A_1cs_webprogramozas_2026-2027/006_zenevalaszto)
 - [Üzenetszámláló](https://kpisti18.github.io/12A_1cs_webprogramozas_2026-2027/007_uzenetszamlalo)
+- [topjoy](https://kpisti18.github.io/12A_1cs_webprogramozas_2026-2027/008_tojoy)
+- [topjoy_fetch](https://kpisti18.github.io/12A_1cs_webprogramozas_2026-2027/009_tojoy_fetch)
